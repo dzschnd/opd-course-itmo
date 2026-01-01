@@ -1,0 +1,158 @@
+mkdir lab0
+cd lab0
+touch crawdaunt3
+mkdir dugtrio7
+cd dugtrio7
+mkdir chingling
+touch noctowl
+mkdir tyrogue
+touch liepard
+touch shellder
+mkdir metapod
+cd ..
+mkdir grimer2
+cd grimer2
+touch skiploom
+mkdir manectric
+touch burmy
+touch empoleon
+mkdir lairon
+cd ..
+touch magnezone8
+mkdir nidoking2
+cd nidoking2
+mkdir chandelure
+mkdir gible
+mkdir wigglytuff
+mkdir oshawott
+cd ..
+touch weedle8
+echo "Способности Torrent Dark Art Hyper Cuttter Shell">>crawdaunt3
+echo "Развитые способности  Tinted Lens">>noctowl
+echo -e "Развитые \nспособности  Prankster">>liepard
+echo -e "weigth=8.8 height=12.0 atk=7 \ndef=10">>shellder
+echo -e "Развитые способности  Infiltrator">>skiploom
+echo -e "Развитые \nспособности  Overcoat">>burmy
+echo -e "Способности  Growl Bubble Swords Dance \nPeck Metal Claw Bubblebeam Swagger Fury Attack Brine Aqua Jet \nWhirlpool Mist Drill Peck Hydro Pump">>empoleon
+echo -e "Развитые способности \nAnalytic">>magnezone8
+echo "Способности  Swarm Venom Shield Dust Oblivious">>weedle8
+chmod 444 crawdaunt3
+chmod 573 dugtrio7
+cd dugtrio7
+chmod 737 chingling
+cd ..
+chmod 060 noctowl
+cd dugtrio7
+chmod 752 tyrogue
+cd ..
+cd dugtrio7
+chmod 444 liepard
+chmod 444 shellder
+chmod 335 metapod
+cd ..
+chmod 577 grimer2
+chmod 046 skiploom
+cd grimer2
+chmod 571 manectric
+chmod 440 burmy
+chmod 060 empoleon
+chmod 576 lairon
+cd ..
+chmod 404 magnezone8
+chmod 524 nidoking2
+cd nidoking2/
+chmod 700 chandelure
+chmod 755 gible
+chmod 752 wigglytuff
+chmod 573 oshawott
+cd ..
+chmod 030 weedle8
+chmod 777 magnezone8
+chmod 777 grimer2
+ln magnezone8 grimer2/skiploommagnezone
+chmod 577 grimer2
+chmod 404 magnezone8
+ln -s nidoking2 Copy_64
+chmod -R 777 dugtrio7
+chmod -R 777 grimer2
+cp -R dugtrio7 grimer2/manectric
+chmod 573 dugtrio7
+cd dugtrio7
+chmod 737 chingling
+chmod 752 tyrogue
+chmod 444 liepard
+chmod 444 shellder
+chmod 335 metapod
+cd ..
+chmod 577 grimer2
+cd grimer2
+chmod 571 manectric
+chmod 440 burmy
+chmod 060 empoleon
+chmod 576 lairon
+cd ..
+chmod 777 grimer2
+ln -s magnezone8 grimer2/empoleonmagnezone
+chmod 577 grimer2
+cat grimer2/burmy dugtrio7/shellder > crawdaunt3_91
+chmod 777 grimer2
+cd grimer2
+chmod 777 lairon
+cd ..
+cp magnezone8 grimer2/lairon
+cd grimer2
+chmod 576 lairon
+cd ..
+chmod 577 grimer2
+chmod 777 weedle8
+chmod 777 dugtrio7
+cp weedle8 dugtrio7/liepardweedle
+chmod 030 weedle8
+chmod 573 dugtrio7 
+chmod 777 magnezone8
+wc -m magnezone8>>magnezone8
+chmod 404 magnezone8
+2>&1
+ls -lt grimer2
+2>&2
+cat magnezone8 | grep "Swa" magnezone8
+2>&1
+chmod 777 dugtrio7/metapod
+ls -R | grep "me" | head -n2 | sort -nk2r
+2>&1
+chmod 335 dugtrio7/metapod
+chmod 777 dugtrio7/metapod
+chmod 777 weedle8
+chmod 777 noctowl
+chmod 777 grimer2/empoleon
+chmod 777 skiploom
+grep -R ^g | wc -l | sort
+#grep: ./grimer2/empoleonmagnezone: No such file or directory
+2>&1
+chmod 335 dugtrio7/metapod
+chmod 030 weedle8
+chmod 060 noctowl
+chmod 060 grimer2/empoleon
+chmod 046 skiploom
+chmod 777 dugtrio7/metapod
+ls -R | grep e$ | sort -r
+chmod 335 dugtrio7/metapod
+2>/dev/null
+chmod 777 weedle8
+rm weedle8
+chmod 777 grimer2
+chmod 777 grimer2/burmy
+rm grimer2/burmy
+chmod 577 grimer2
+rm Copy_64
+chmod 777 grimer2
+chmod 777 grimer2/skiploommagnezone
+rm grimer2/skiploommagnezone
+chmod 777 dugtrio7
+chmod 777 dugtrio7/liepard
+chmod 777 dugtrio7/shellder
+chmod 777 dugtrio7/metapod
+rm -r dugtrio7
+chmod 777 grimer2/lairon
+chmod 777 grimer2/lairon/magnezone8
+rm -r grimer2/lairon

@@ -1,0 +1,75 @@
+[s372828@helios ~]$ mkdir lab0
+[s372828@helios ~]$ cd lab0
+[s372828@helios ~/lab0]$ touch crawdaunt3
+[s372828@helios ~/lab0]$ mkdir dugtrio7
+[s372828@helios ~/lab0]$ cd dugtrio7
+[s372828@helios ~/lab0/dugtrio7]$ mkdir chingling
+[s372828@helios ~/lab0/dugtrio7]$ touch noctowl
+[s372828@helios ~/lab0/dugtrio7]$ mkdir tyrogue
+[s372828@helios ~/lab0/dugtrio7]$ touch liepard
+[s372828@helios ~/lab0/dugtrio7]$ touch shellder
+[s372828@helios ~/lab0/dugtrio7]$ mkdir metapod
+[s372828@helios ~/lab0/dugtrio7]$ cd ..
+[s372828@helios ~/lab0]$ mkdir grimer2
+[s372828@helios ~/lab0]$ cd grimer2
+[s372828@helios ~/lab0/grimer2]$ touch skiploom
+[s372828@helios ~/lab0/grimer2]$ mkdir manectric
+[s372828@helios ~/lab0/grimer2]$ touch burmy
+[s372828@helios ~/lab0/grimer2]$ touch empoleon
+[s372828@helios ~/lab0/grimer2]$ mkdir lairon
+[s372828@helios ~/lab0/grimer2]$ cd ..
+[s372828@helios ~/lab0]$ touch magnezone8
+[s372828@helios ~/lab0]$ mkdir nidoking2
+[s372828@helios ~/lab0]$ cd nidoking2
+[s372828@helios ~/lab0/nidoking2]$ mkdir chandelure
+[s372828@helios ~/lab0/nidoking2]$ mkdir gible
+[s372828@helios ~/lab0/nidoking2]$ mkdir wigglytuff
+[s372828@helios ~/lab0/nidoking2]$ mkdir oshawott
+[s372828@helios ~/lab0/nidoking2]$ cd ..
+[s372828@helios ~/lab0]$ touch weedle8
+[s372828@helios ~/lab0]$ echo Способности Torrent Dark Art Hyper Cuttter Shell>>crawdaunt3
+[s372828@helios ~/lab0]$ echo Развитые способности  Tinted Lens>>noctowl
+[s372828@helios ~/lab0]$ echo -e Развитые \nспособности  Prankster liepard
+[s372828@helios ~/lab0]$ echo -e weigth=8.8 height=12.0 atk=7 \ndef=10>>shellder
+[s372828@helios ~/lab0]$ echo -e Развитые способности  Infiltrator>>skiploom
+[s372828@helios ~/lab0]$ echo -e Развитые \nспособности  Overcoat>>burmy
+[s372828@helios ~/lab0]$ echo -e Способности  Growl Bubble Swords Dance \nPeck Metal Claw Bubblebeam Swagger Fury Attack Brine Aqua Jet \nWhirlpool Mist Drill Peck Hydro Pump empoleon
+[s372828@helios ~/lab0]$ echo -e Развитые способности \nAnalytic>>magnezone8
+[s372828@helios ~/lab0]$ echo Способности  Swarm Venom Shield Dust Oblivious>>weedle8
+[s372828@helios ~/lab0]$ chmod 444 crawdaunt3
+[s372828@helios ~/lab0]$ chmod 573 dugtrio7
+[s372828@helios ~/lab0]$ chmod 737 chingling
+[s372828@helios ~/lab0]$ cd dugtrio7
+[s372828@helios ~/lab0/dugtrio7]$ chmod 737 chingling
+[s372828@helios ~/lab0/dugtrio7]$ cd ..
+[s372828@helios ~/lab0]$ chmod 060 noctowl
+[s372828@helios ~/lab0]$ cd dugtrio7
+[s372828@helios ~/lab0/dugtrio7]$ chmod 752 tyrogue
+[s372828@helios ~/lab0/dugtrio7]$ cd ..
+[s372828@helios ~/lab0]$ cd dugtrio7
+[s372828@helios ~/lab0/dugtrio7]$ chmod 444 liepard
+[s372828@helios ~/lab0/dugtrio7]$ chmod 444 shellder
+[s372828@helios ~/lab0/dugtrio7]$ chmod 335 metapod
+[s372828@helios ~/lab0/dugtrio7]$ cd ..
+[s372828@helios ~/lab0]$ chmod 577 grimer2
+[s372828@helios ~/lab0]$ chmod 046 skiploom
+[s372828@helios ~/lab0]$ cd grimer2
+[s372828@helios ~/lab0/grimer2]$ chmod 571 manectric
+[s372828@helios ~/lab0/grimer2]$ chmod 440 burmy
+[s372828@helios ~/lab0/grimer2]$ chmod 060 empoleon
+[s372828@helios ~/lab0/grimer2]$ chmod 576 lairon
+[s372828@helios ~/lab0/grimer2]$ cd ..
+[s372828@helios ~/lab0]$ chmod 404 magnezone8
+[s372828@helios ~/lab0]$ chmod 524 nidoking2
+[s372828@helios ~/lab0]$ cd nidoking2/
+[s372828@helios ~/lab0/nidoking2]$ chmod 700 chandelure
+[s372828@helios ~/lab0/nidoking2]$ chmod 755 gible
+[s372828@helios ~/lab0/nidoking2]$ chmod 752 wigglytuff
+[s372828@helios ~/lab0/nidoking2]$ chmod 573 oshawott
+[s372828@helios ~/lab0/nidoking2]$ cd ..
+[s372828@helios ~/lab0]$ chmod 030 weedle8
+[s372828@helios ~/lab0]$ chmod 777 magnezone8
+[s372828@helios ~/lab0]$ chmod 777 grimer2
+[s372828@helios ~/lab0]$ ln magnezone8 grimer2/skiploommagnezone
+[s372828@helios ~/lab0]$ chmod 577 grimer2
+[s372828@helios ~/lab0]$ ln -s nidoking2 Copy_64
